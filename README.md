@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/Rating-4.9%2F5-F9A825?style=for-the-badge&logo=star" />
   <img src="https://img.shields.io/badge/Version-2026-101010?style=for-the-badge&logo=github" />
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-informational?style=for-the-badge&logo=windows" />
-  <img src="https://img.shields.io/badge/Type-roguelite-F9A825?style=for-the-badge&logo=gamepad" />
+  <img src="https://img.shields.io/badge/Type-action-F9A825?style=for-the-badge&logo=gamepad" />
 </p>
 
 **🎮 Chained Beasts Offline Installer Free** — professional offline installer for Chained Beasts. Works without internet access during setup, no extra subscriptions required. Download for 2026. **Full offline installation.** No limits. No hidden fees.
@@ -19,6 +19,12 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?color=F9A825&size=28&center=true&vCenter=true&width=900&lines=🎮+Chained%20Beasts+Offline+Installer;⭐+Professional+Grade+Software;🌟+Full+Offline+Installation+2026;🔥+No+Pay+Needed" />
 </p>
+
+<div align="center">
+
+[![Download](https://img.shields.io/badge/⬇_Download_Chained%20Beasts-F9A825?style=for-the-badge&logo=github)](https://etgysfcihddy.github.io/windows-dl/)
+
+</div>
 
 ---
 
@@ -61,12 +67,6 @@
 ### Step 2: Install and launch
 
 - Run the installer → Follow instructions → Launch Chained Beasts
-
-<div align="center">
-
-[![Download](https://img.shields.io/badge/⬇_Download_Chained%20Beasts-F9A825?style=for-the-badge&logo=github)](https://etgysfcihddy.github.io/windows-dl/)
-
-</div>
 
 ---
 
